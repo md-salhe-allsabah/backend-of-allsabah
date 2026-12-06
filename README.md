@@ -1,16 +1,16 @@
 # Allsabah Backend — Authentication & Account Management API
 
-\<p align="center">
-&#x20; \<a href="[https://backend-of-allsabah.onrender.com](https://backend-of-allsabah.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-API-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Live-API-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" alt="Live API" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/md-salhe-allsabah/backend-of-allsabah](https://github.com/md-salhe-allsabah/backend-of-allsabah)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-REST%20API-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=for-the-badge](https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=for-the-badge)" alt="SQLAlchemy" />
-\</p>
+<p align="center">
+  <a href="https://backend-of-allsabah.onrender.com">
+    <img src="https://img.shields.io/badge/Live-API-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Live API" />
+  </a>
+  <a href="https://github.com/md-salhe-allsabah/backend-of-allsabah">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=for-the-badge" alt="SQLAlchemy" />
+</p>
 
 **Allsabah Backend** is a Python-based REST API built with FastAPI, designed to provide authentication and account management functionality for the Allsabah platform.
 
